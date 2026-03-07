@@ -5,23 +5,23 @@
 Summary:	OpenTelemetry Protobuf encoding
 Summary(pl.UTF-8):	Kodowanie Protobuf dla OpenTelemetry
 Name:		python3-opentelemetry-exporter-otlp-proto-common
-Version:	1.39.1
+Version:	1.40.0
 Release:	1
 License:	Apache v2.0
 Group:		Libraries/Python
 #Source0Download: https://pypi.org/simple/opentelemetry-exporter-otlp-proto-common/
 Source0:	https://files.pythonhosted.org/packages/source/o/opentelemetry-exporter-otlp-proto-common/opentelemetry_exporter_otlp_proto_common-%{version}.tar.gz
-# Source0-md5:	3aab9aa536cc20138fa610d6be91e984
+# Source0-md5:	ab72fb66a40f02085b4e95c313d84e8a
 URL:		https://pypi.org/project/opentelemetry-exporter-otlp-proto-common/
 BuildRequires:	python3-build
 BuildRequires:	python3-hatchling
 BuildRequires:	python3-installer
 BuildRequires:	python3-modules >= 1:3.9
 %if %{with tests}
-BuildRequires:	python3-opentelemetry-api = 1.39.1
-BuildRequires:	python3-opentelemetry-proto = 1.39.1
-BuildRequires:	python3-opentelemetry-sdk = 1.39.1
-BuildRequires:	python3-opentelemetry-test-utils = 0.60
+BuildRequires:	python3-opentelemetry-api = 1.40.0
+BuildRequires:	python3-opentelemetry-proto = 1.40.0
+BuildRequires:	python3-opentelemetry-sdk = 1.40.0
+BuildRequires:	python3-opentelemetry-test-utils = 0.61
 %endif
 BuildRequires:	rpm-pythonprov
 BuildRequires:	rpmbuild(macros) >= 2.044
